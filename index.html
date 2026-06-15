@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sana Küçük Bir Hediye</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="flash"></div>
+  <div id="burst" class="burst"></div>
+  <div id="heartCursor">💗</div>
+  <div id="confetti"></div>
+
+  <div id="partyDecor" class="party-decor hidden">
+    <div class="banner">🎉 HAPPY BIRTHDAY 🎉</div>
+    <div class="balloons">🎈 🎀 🎈 💜 🎈 🎀 🎈</div>
+  </div>
+
+  <div class="stars">
+    <span>⭐</span><span>🌟</span><span>⭐</span><span>🌟</span>
+    <span>⭐</span><span>🌟</span><span>⭐</span><span>🌟</span>
+    <span>⭐</span><span>🌟</span><span>⭐</span><span>🌟</span>
+    <span>⭐</span><span>🌟</span><span>⭐</span><span>🌟</span>
+  </div>
+<div id="catWalk">
+  <img id="cat" src="cat.png" alt="Kedi" />
+</div>
+  <main class="card">
+    <h1 id="title">Sana küçük bir hediyem var 🎁</h1>
+    <p id="text">Görmek ister misin?</p>
+
+    <div class="buttons">
+      <button onclick="nextStep()">yes!!</button>
+      <button id="noBtn" onclick="moveButton(this)">no thanks</button>
+    </div>
+
+    <div id="giftArea">
+      <div id="light" class="light hidden"></div>
+
+      <img
+        id="giftImage"
+        class="gift-img hidden"
+        src="gift-box.png"
+        alt="Hediye Kutusu"
+      />
+
+      <div id="surprise" class="hidden">
+  <div class="final-scene">
+    <div class="sparkle-line">✦ ✧ ✦</div>
+
+    <div class="final-illustration">
+      <span>🐶</span>
+      <span>🎂</span>
+      <span>💜</span>
+    </div>
+
+    <div class="birthday-card">
+      <h2>İyi ki doğdun 💜</h2>
+      <p>
+       mutlu yıllar, seni çok seviyorum kokulu ravza...
+      </p>
+      <p class="signature">— my women 🎁</p>
+    </div>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
